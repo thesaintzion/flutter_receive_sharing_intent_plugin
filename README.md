@@ -1,4 +1,4 @@
-# receive_sharing_intent
+# flutter_receive_sharing_intent_plugin
 [![pub package](https://img.shields.io/pub/v/receive_sharing_intent.svg)](https://pub.dev/packages/receive_sharing_intent)
 
 A Flutter plugin that enables flutter apps to receive sharing photos, videos, text, urls or any other file types from another app.
